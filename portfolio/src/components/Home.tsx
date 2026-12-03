@@ -7,6 +7,7 @@ import Contact from "./sections/Contact";
 import Footer from "./Footer";
 import { ShootingStars } from "./ui/shooting-stars";
 import moon from "../assets/moon.png";
+import silhouette from "../assets/Silhouette Stargazer on a Grassy Hill.png";
 
 export default function Home() {
 	const [currentSection, setCurrentSection] = useState<string>("HEADER");
@@ -93,8 +94,14 @@ export default function Home() {
 					</div>
 				</div>
 			</ShootingStars>
-			<div className="bg-linear-to-b from-[#07081f] to-[#020711] h-10" />
+			{/* <div className="bg-linear-to-b from-[#07081f] to-[#020711] h-10" /> */}
 			<div>
+				<img
+					src={silhouette}
+					alt="Silhouette Stargazer on a Grassy Hill"
+					className="w-full h-auto absolute bottom-0 z-5"
+          draggable={false}
+				/>
 				<div className="w-3/4 m-auto">
 					<About />
 				</div>
