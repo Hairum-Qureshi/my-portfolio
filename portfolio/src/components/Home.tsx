@@ -83,7 +83,6 @@ export default function Home() {
 				<div className="w-2/3 mx-30 -mt-20">
 					<h3 className="text-white text-3xl font-pangolin">Hello, I'm</h3>
 					<h1 className="text-white text-9xl font-bold text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4] font-bayon">Hairum Qureshi</h1>
-					<div className="w-5/6 border border-sky-600 shadow-[0_0_10px_#34d399,0_0_20px_#10b981] my-3 bg-linear-to-r transition duration-1000 group-hover:duration-200" />
 					<div>
 						<p className="text-3xl text-slate-300 m-auto font-pangolin tracking-wide">
 							A full-stack developer with a curiosity that rarely lets me sleep.
