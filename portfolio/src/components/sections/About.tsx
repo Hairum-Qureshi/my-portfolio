@@ -8,7 +8,7 @@ export default function About() {
 			className="flex h-screen flex-row overflow-hidden from-gray-800 to-black"
 		>
 			<div className="flex w-1/2 min-h-0 flex-col p-5 text-slate-300">
-				<h2 className="mb-4 shrink-0 text-xl font-semibold uppercase font-mono">
+				<h2 className="mb-4 shrink-0 text-3xl font-semibold uppercase font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
 					About
 				</h2>
 				<div className="min-h-0 flex-1 overflow-y-auto custom-scrollbar pr-4">
@@ -55,7 +55,7 @@ export default function About() {
 				</div>
 			</div>
 			<div className="flex w-1/2 min-h-0 flex-col p-5 text-slate-300">
-				<h2 className="mb-4 shrink-0 text-xl font-semibold uppercase font-mono">
+				<h2 className="mb-4 shrink-0 text-3xl font-semibold uppercase font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
 					My Journey
 				</h2>
 				<div className="relative min-h-0 flex-1">
