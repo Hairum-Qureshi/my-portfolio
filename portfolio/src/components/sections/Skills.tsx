@@ -283,9 +283,12 @@ export default function Skills() {
 			id="skills"
 			className="flex flex-col min-h-screen max-h-auto text-slate-300 p-5"
 		>
-			<h2 className="text-3xl font-semibold uppercase my-5 font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
-				Skills
-			</h2>
+			<div className="flex items-center w-full justify-center">
+				<h2 className="text-4xl font-semibold uppercase my-5 font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
+					Skills
+				</h2>
+				<div className="h-1 mx-3 bg-sky-200 w-full flex items-center border border-sky-200 shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]" />
+			</div>
 			<div className="flex flex-col h-full items-center">
 				<div className="p-3">
 					<p className="text-base mb-1 font-mono">My current GitHub stats:</p>
