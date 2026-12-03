@@ -291,7 +291,7 @@ export default function Skills() {
 			</div>
 			<div className="flex flex-col h-full items-center">
 				<div className="p-3">
-					<p className="text-base mb-1 font-mono">My current GitHub stats:</p>
+					<p className="text-base mb-1 font-pangolin">My current GitHub stats:</p>
 					<GitHubCalendar username="Hairum-Qureshi" />
 				</div>
 				<div className="mr-auto my-6 space-y-6">
