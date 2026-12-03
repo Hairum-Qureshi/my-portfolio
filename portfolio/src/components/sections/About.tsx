@@ -12,7 +12,7 @@ export default function About() {
 					About
 				</h2>
 				<div className="min-h-0 flex-1 overflow-y-auto pr-4">
-					<p className="text-xl font-pangolin font-semibold">
+					<p className="text-lg font-pangolin font-semibold">
 						Hi, I'm Hairum, a full-stack developer and computer science graduate
 						student who enjoys building applications and understanding how the
 						pieces behind them fit together.
