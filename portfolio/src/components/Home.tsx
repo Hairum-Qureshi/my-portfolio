@@ -79,11 +79,17 @@ export default function Home() {
 					draggable={false}
 					alt="Full Moon"
 				/>
-				<div>
+				<div className = "w-3/4 mx-30">
 					<h3 className="text-white text-3xl">Hello, I'm</h3>
 					<h1 className="text-white text-9xl font-bold">Hairum Qureshi</h1>
 
 					<div className="w-full border border-sky-600 shadow-[0_0_10px_#34d399,0_0_20px_#10b981] my-3 bg-linear-to-r transition duration-1000 group-hover:duration-200" />
+
+					<div>
+						<p className="text-3xl text-slate-300 m-auto font-pangolin tracking-wide">
+							A Full Stack Developer & endlessly curious builder who enjoys challenging himself
+						</p>
+					</div>
 
 					{/* <div>
             <p className="text-sm text-slate-300 m-auto uppercase tracking-widest">
