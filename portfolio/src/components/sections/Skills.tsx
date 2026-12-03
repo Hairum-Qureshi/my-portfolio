@@ -11,7 +11,8 @@ import {
 	SiReactquery,
 	SiPostman,
 	SiNeon,
-	SiDrizzle
+	SiDrizzle,
+	SiRedis
 } from "react-icons/si";
 import {
 	FaPython,
@@ -34,6 +35,7 @@ import { TbBrandSocketIo } from "react-icons/tb";
 import { VscVscode } from "react-icons/vsc";
 import { FaDatabase } from "react-icons/fa6";
 import Pill from "../Pill";
+import Squircle from "../Squircle";
 
 const languages: {
 	language: string;
@@ -291,11 +293,30 @@ export default function Skills() {
 			</div>
 			<div className="flex flex-col h-full items-center">
 				<div className="p-3">
-					<p className="text-base mb-1 font-pangolin">My current GitHub stats:</p>
+					<p className="text-base mb-1 font-pangolin">
+						My current GitHub stats:
+					</p>
 					<GitHubCalendar username="Hairum-Qureshi" />
 				</div>
-				<div className="mr-auto my-6 space-y-6">
-					<div>
+				<div className="my-6 space-y-6">
+					<div className="flex justify-center flex-col">
+						<h3 className="mb-3 text-3xl text-center w-full font-bayon tracking-widest text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
+							My Go-To Tech Stack
+						</h3>
+						<p className="text-center font-pangolin italic text-slate-500">
+							These are the technologies I frequently use in my personal projects!
+						</p>
+						<div className="flex my-4 space-x-3 justify-center">
+							<Squircle text="React" icon={<FaReact />} />
+							<Squircle text="TailwindCSS" icon={<SiTailwindcss />} />
+							<Squircle text="Nest.js" icon={<SiNestjs />} />
+							<Squircle text="Postgres" icon={<BiLogoPostgresql />} />
+							<Squircle text="NeonDB" icon={<SiNeon />} />
+							<Squircle text="Drizzle" icon={<SiDrizzle />} />
+							<Squircle text="Redis" icon={<SiRedis />} />
+						</div>
+					</div>
+					{/* <div>
 						<h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-slate-500">
 							Languages
 						</h3>
@@ -515,7 +536,7 @@ export default function Skills() {
 								/>
 							))}
 						</div>
-					</div>
+					</div> */}
 				</div>
 			</div>
 		</div>
