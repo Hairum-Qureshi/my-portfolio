@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Pangolin&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Bayon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Margarine&display=swap');
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 @import "tw-animate-css";
@@ -9,6 +10,7 @@
 @theme {
   --font-pangolin: "Pangolin", cursive;
   --font-bayon: "Bayon", cursive;   
+  --font-margarine: "Margarine", cursive;
 }
 
 @custom-variant dark (&:is(.dark *));
