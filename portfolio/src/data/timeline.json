@@ -1,132 +1,211 @@
 [
 	{
 		"date": "November 2026",
-		"title": "Rebuilt My High School Writers' Club Website",
-		"body": "Revisited one of my earliest projects, rebuilding it from the ground up with years of accumulated knowledge and experience. From implementing custom authentication and integrating PostgreSQL and Redis to redesigning the user experience, the project served as a reminder of how far I've come since I first started programming."
+		"events": [
+			{
+				"title": "Rebuilt My High School Writers' Club Website",
+				"body": "Revisited one of my earliest projects, rebuilding it from the ground up with years of accumulated knowledge and experience. From implementing custom authentication and integrating PostgreSQL and Redis to redesigning the user experience, the project served as a reminder of how far I've come since I first started programming."
+			}
+		]
 	},
 	{
 		"date": "October 2026",
-		"title": "Started Exploring Java and Spring Boot",
-		"body": "Returned to Java after several years and began exploring Spring Boot to broaden my backend development experience beyond Node.js and NestJS. I wanted to challenge myself by working within an unfamiliar ecosystem and exploring a different approach to backend architecture."
+		"events": [
+			{
+				"title": "Started Exploring Java and Spring Boot",
+				"body": "Returned to Java after several years and began exploring Spring Boot to broaden my backend development experience beyond Node.js and NestJS. I wanted to challenge myself by working within an unfamiliar ecosystem and exploring a different approach to backend architecture."
+			}
+		]
 	},
 	{
 		"date": "September 2026",
-		"title": "Explored Drizzle ORM",
-		"body": "After intentionally learning PostgreSQL through raw SQL, I began experimenting with Drizzle ORM. This allowed me to simplify database interactions while continuing to strengthen my understanding of relational databases, relationships, and data modeling."
-	},
-	{
-		"date": "September 2026",
-		"title": "Joined the CS+Social Good Internship",
-		"body": "Joined the CS+Social Good software engineering internship, where I gained the opportunity to contribute to a real-world project, collaborate with other developers, and apply my technical knowledge beyond personal and academic projects."
+		"events": [
+			{
+				"title": "Explored Drizzle ORM",
+				"body": "After intentionally learning PostgreSQL through raw SQL, I began experimenting with Drizzle ORM. This allowed me to simplify database interactions while continuing to strengthen my understanding of relational databases, relationships, and data modeling."
+			},
+			{
+				"title": "Joined the CS+Social Good Internship",
+				"body": "Joined the CS+Social Good software engineering internship, where I gained the opportunity to contribute to a real-world project, collaborate with other developers, and apply my technical knowledge beyond personal and academic projects."
+			}
+		]
 	},
 	{
 		"date": "August 2026",
-		"title": "Started Graduate School at UD",
-		"body": "Began my graduate studies in Computer and Information Sciences at the University of Delaware, furthering my education in software engineering while exploring advanced concepts in algorithms, systems, and computer science."
+		"events": [
+			{
+				"title": "Started Graduate School at UD",
+				"body": "Began my graduate studies in Computer and Information Sciences at the University of Delaware, furthering my education in software engineering while exploring advanced concepts in algorithms, systems, and computer science."
+			}
+		]
 	},
 	{
 		"date": "May 2026",
-		"title": "Graduated as a First-Generation College Student",
-		"body": "Earned my B.S. in Computer Science from the University of Delaware as a first-generation college graduate. Four years of coursework, personal projects, and collaborative experiences helped shape both my technical foundation and my identity as a developer."
+		"events": [
+			{
+				"title": "Graduated as a First-Generation College Student",
+				"body": "Earned my B.S. in Computer Science from the University of Delaware as a first-generation college graduate. Four years of coursework, personal projects, and collaborative experiences helped shape both my technical foundation and my identity as a developer."
+			}
+		]
 	},
 	{
 		"date": "March 2026",
-		"title": "Accepted into UD's Graduate CIS Program",
-		"body": "Received my acceptance into the University of Delaware's Computer and Information Sciences graduate program, marking the beginning of the next chapter in my academic and software engineering journey."
-	},
-	{
-		"date": "March 2026",
-		"title": "Returned to HenHacks",
-		"body": "Participated in HenHacks for the second time, collaborating with a team to build a full-stack application under a tight deadline. It was an opportunity to put my growing technical skills into practice while becoming a more effective teammate."
+		"events": [
+			{
+				"title": "Accepted into UD's Graduate CIS Program",
+				"body": "Received my acceptance into the University of Delaware's Computer and Information Sciences graduate program, marking the beginning of the next chapter in my academic and software engineering journey."
+			},
+			{
+				"title": "Returned to HenHacks",
+				"body": "Participated in HenHacks for the second time, collaborating with a team to build a full-stack application under a tight deadline. It was an opportunity to put my growing technical skills into practice while becoming a more effective teammate."
+			}
+		]
 	},
 	{
 		"date": "February 2026",
-		"title": "Deployed My First Full-Stack Monorepo",
-		"body": "Successfully deployed my first full-stack monorepo, learning how to organize, maintain, and deploy multiple parts of an application within a shared codebase. This encouraged me to think more intentionally about project structure."
+		"events": [
+			{
+				"title": "Deployed My First Full-Stack Monorepo",
+				"body": "Successfully deployed my first full-stack monorepo, learning how to organize, maintain, and deploy multiple parts of an application within a shared codebase. This encouraged me to think more intentionally about project structure."
+			}
+		]
 	},
 	{
 		"date": "January 2026",
-		"title": "Transitioned from Express.js to NestJS",
-		"body": "After being introduced to NestJS through coursework, I grew to appreciate its structured and opinionated architecture. I began adopting it in my personal projects, marking a shift toward more intentional and maintainable backend development."
+		"events": [
+			{
+				"title": "Transitioned from Express.js to NestJS",
+				"body": "After being introduced to NestJS through coursework, I grew to appreciate its structured and opinionated architecture. I began adopting it in my personal projects, marking a shift toward more intentional and maintainable backend development."
+			}
+		]
 	},
 	{
 		"date": "September 2025",
-		"title": "Discovered NestJS",
-		"body": "Built a full-stack expense-splitting application using NestJS, Prisma, and Auth0 for a team course project. The experience introduced me to a more structured approach to backend development and sparked what would become a lasting interest in NestJS."
-	},
-	{
-		"date": "September 2025",
-		"title": "Began My Senior Capstone",
-		"body": "Entered my final undergraduate year, beginning my senior capstone while actively pursuing software engineering internships. I wanted to bridge the gap between academic knowledge and professional software development."
+		"events": [
+			{
+				"title": "Discovered NestJS",
+				"body": "Built a full-stack expense-splitting application using NestJS, Prisma, and Auth0 for a team course project. The experience introduced me to a more structured approach to backend development and sparked what would become a lasting interest in NestJS."
+			},
+			{
+				"title": "Began My Senior Capstone",
+				"body": "Entered my final undergraduate year, beginning my senior capstone while actively pursuing software engineering internships. I wanted to bridge the gap between academic knowledge and professional software development."
+			}
+		]
 	},
 	{
 		"date": "May 2025",
-		"title": "Became a More Independent Developer",
-		"body": "Started dedicating more time to personal projects and independent learning. I became increasingly comfortable exploring unfamiliar technologies, working through problems without tutorials, and turning my own ideas into functional applications."
+		"events": [
+			{
+				"title": "Became a More Independent Developer",
+				"body": "Started dedicating more time to personal projects and independent learning. I became increasingly comfortable exploring unfamiliar technologies, working through problems without tutorials, and turning my own ideas into functional applications."
+			}
+		]
 	},
 	{
 		"date": "August 2024",
-		"title": "Deployed My First MERN Application",
-		"body": "Built and deployed an anonymous note-posting application using the MERN stack and Vercel. Seeing an application I had built from scratch become accessible on the web was a rewarding milestone in my full-stack development journey."
+		"events": [
+			{
+				"title": "Deployed My First MERN Application",
+				"body": "Built and deployed an anonymous note-posting application using the MERN stack and Vercel. Seeing an application I had built from scratch become accessible on the web was a rewarding milestone in my full-stack development journey."
+			}
+		]
 	},
 	{
 		"date": "May 2024",
-		"title": "Adopted Tailwind CSS",
-		"body": "Transitioned from traditional CSS to Tailwind CSS, discovering how utility-first styling could simplify frontend development and help me build more consistent, maintainable interfaces."
+		"events": [
+			{
+				"title": "Adopted Tailwind CSS",
+				"body": "Transitioned from traditional CSS to Tailwind CSS, discovering how utility-first styling could simplify frontend development and help me build more consistent, maintainable interfaces."
+			}
+		]
 	},
 	{
 		"date": "March 2024",
-		"title": "Attended My First Hackathon",
-		"body": "Participated in HenHacks at the University of Delaware. Building alongside other developers under a tight deadline introduced me to collaborative development, Git workflows, and the challenges of turning an idea into a working application in a limited amount of time."
+		"events": [
+			{
+				"title": "Attended My First Hackathon",
+				"body": "Participated in HenHacks at the University of Delaware. Building alongside other developers under a tight deadline introduced me to collaborative development, Git workflows, and the challenges of turning an idea into a working application in a limited amount of time."
+			}
+		]
 	},
 	{
 		"date": "January 2024",
-		"title": "Transitioned to TypeScript",
-		"body": "Began replacing JavaScript with TypeScript in my projects. What initially felt like additional complexity quickly became something I appreciated for its type safety, developer experience, and ability to make larger codebases easier to maintain."
+		"events": [
+			{
+				"title": "Transitioned to TypeScript",
+				"body": "Began replacing JavaScript with TypeScript in my projects. What initially felt like additional complexity quickly became something I appreciated for its type safety, developer experience, and ability to make larger codebases easier to maintain."
+			}
+		]
 	},
 	{
 		"date": "August 2023",
-		"title": "Became a Teaching Assistant and Technical Support Assistant",
-		"body": "Joined UD's Computer Science department as a teaching assistant and the Lerner College Tech Deck as a technical support assistant. Both roles helped me grow beyond writing code by strengthening my communication, troubleshooting, and problem-solving skills."
+		"events": [
+			{
+				"title": "Became a Teaching Assistant and Technical Support Assistant",
+				"body": "Joined UD's Computer Science department as a teaching assistant and the Lerner College Tech Deck as a technical support assistant. Both roles helped me grow beyond writing code by strengthening my communication, troubleshooting, and problem-solving skills."
+			}
+		]
 	},
 	{
 		"date": "December 2022",
-		"title": "Started Learning React",
-		"body": "Began exploring component-based frontend development with React. Although concepts like state, props, and hooks initially challenged me, understanding how they worked together changed the way I approached building user interfaces."
+		"events": [
+			{
+				"title": "Started Learning React",
+				"body": "Began exploring component-based frontend development with React. Although concepts like state, props, and hooks initially challenged me, understanding how they worked together changed the way I approached building user interfaces."
+			}
+		]
 	},
 	{
 		"date": "August 2022",
-		"title": "Started My Computer Science Degree",
-		"body": "Began studying Computer Science at the University of Delaware. After years of independently learning web development, I was introduced to the theoretical foundations behind programming, including algorithms, data structures, and low-level programming."
+		"events": [
+			{
+				"title": "Started My Computer Science Degree",
+				"body": "Began studying Computer Science at the University of Delaware. After years of independently learning web development, I was introduced to the theoretical foundations behind programming, including algorithms, data structures, and low-level programming."
+			}
+		]
 	},
 	{
 		"date": "January 2022",
-		"title": "Dove Deeper into MongoDB",
-		"body": "Expanded my understanding of MongoDB through data modeling, Mongoose schemas, and CRUD operations. I became increasingly interested in how applications store, organize, and retrieve their data."
-	},
-	{
-		"date": "January 2022",
-		"title": "Explored the MERN Stack",
-		"body": "Began exploring how MongoDB, Express, React, and Node.js could work together to create full-stack applications. I was no longer just learning individual technologies, but beginning to understand how an entire application fits together."
-	},
-	{
-		"date": "January 2022",
-		"title": "Took My First Steps into Backend Development",
-		"body": "Discovered Node.js and Express.js and began experimenting with building APIs. Learning what happens behind the user interface opened up an entirely new side of web development that would eventually become one of my greatest technical interests."
+		"events": [
+			{
+				"title": "Dove Deeper into MongoDB",
+				"body": "Expanded my understanding of MongoDB through data modeling, Mongoose schemas, and CRUD operations. I became increasingly interested in how applications store, organize, and retrieve their data."
+			},
+			{
+				"title": "Explored the MERN Stack",
+				"body": "Began exploring how MongoDB, Express, React, and Node.js could work together to create full-stack applications. I was no longer just learning individual technologies, but beginning to understand how an entire application fits together."
+			},
+			{
+				"title": "Took My First Steps into Backend Development",
+				"body": "Discovered Node.js and Express.js and began experimenting with building APIs. Learning what happens behind the user interface opened up an entirely new side of web development that would eventually become one of my greatest technical interests."
+			}
+		]
 	},
 	{
 		"date": "March 2020",
-		"title": "Turned Lockdown into a Learning Opportunity",
-		"body": "Spent much of the pandemic improving my JavaScript skills and rebuilding my high school club website from scratch. With more time to experiment, I discovered how rewarding independent learning and building something of my own could be."
+		"events": [
+			{
+				"title": "Turned Lockdown into a Learning Opportunity",
+				"body": "Spent much of the pandemic improving my JavaScript skills and rebuilding my high school club website from scratch. With more time to experiment, I discovered how rewarding independent learning and building something of my own could be."
+			}
+		]
 	},
 	{
 		"date": "September 2019",
-		"title": "Built My First Major Project",
-		"body": "Created a website for my high school club using HTML, CSS, JavaScript, and Firebase. It was my first experience building something for an actual purpose beyond following tutorials, and my first introduction to connecting a website to a database."
+		"events": [
+			{
+				"title": "Built My First Major Project",
+				"body": "Created a website for my high school club using HTML, CSS, JavaScript, and Firebase. It was my first experience building something for an actual purpose beyond following tutorials, and my first introduction to connecting a website to a database."
+			}
+		]
 	},
 	{
 		"date": "June 2019",
-		"title": "Where It All Began",
-		"body": "Started teaching myself HTML, CSS, and JavaScript through YouTube tutorials and small experiments. What began as simple curiosity about how websites were made eventually grew into a passion for software development."
+		"events": [
+			{
+				"title": "Where It All Began",
+				"body": "Started teaching myself HTML, CSS, and JavaScript through YouTube tutorials and small experiments. What began as simple curiosity about how websites were made eventually grew into a passion for software development."
+			}
+		]
 	}
 ]
