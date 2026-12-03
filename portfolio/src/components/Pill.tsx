@@ -1,26 +1,23 @@
 import type { JSX } from "react/jsx-runtime";
 
 export default function Pill({
-  index,
-  tailwindColor,
-  icon,
-  skillData,
+	tailwindColor,
+	icon,
+	skillData
 }: {
-  index: number;
-  tailwindColor: string;
-  icon: JSX.Element;
-  skillData: string;
+	tailwindColor: string;
+	icon: JSX.Element;
+	skillData: string;
 }) {
-  return (
-    <div
-      key={index}
-      className="
-        group inline-flex items-center gap-2
+	return (
+		<div
+			className="
+        group inline-flex items-center gap-3
         rounded-full
         border border-slate-700/60
         bg-slate-800/50
-        px-3 py-1.5
-        text-sm font-medium text-slate-300
+        px-6 py-2.5
+        text-sm font-medium text-slate-300 sm:text-base
         shadow-sm
         transition-all duration-200
         hover:border-slate-600
@@ -28,20 +25,20 @@ export default function Pill({
         hover:text-white
         hover:shadow-md
       "
-    >
-      <span
-        className={`
+		>
+			<span
+				className={`
           flex items-center justify-center
-          text-base
+          text-base sm:text-lg
           transition-transform duration-200
           group-hover:scale-110
           ${tailwindColor}
         `}
-      >
-        {icon}
-      </span>
+			>
+				{icon}
+			</span>
 
-      <span>{skillData}</span>
-    </div>
-  );
+			<span className="font-pangolin">{skillData}</span>
+		</div>
+	);
 }
