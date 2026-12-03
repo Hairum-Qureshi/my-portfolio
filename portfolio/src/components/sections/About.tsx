@@ -5,9 +5,12 @@ export default function About() {
 			className="flex h-auto overflow-hidden from-gray-800 to-black"
 		>
 			<div className="flex w-full min-h-0 flex-col p-5 text-slate-300">
-				<h2 className="mb-4 shrink-0 text-4xl font-semibold uppercase font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
-					About
-				</h2>
+				<div className="flex items-center w-full justify-center">
+					<h2 className="text-4xl font-semibold uppercase my-4 font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
+						About
+					</h2>
+					<div className="h-1 bg-sky-200 w-full mx-3 items-center border border-sky-200 shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]" />
+				</div>
 				<div className="relative min-h-0 flex-1">
 					<div className="h-full overflow-y-auto custom-scrollbar pr-4">
 						<div>
