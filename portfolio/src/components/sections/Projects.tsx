@@ -9,7 +9,7 @@ export default function Projects() {
 			id="projects"
 			className="flex flex-col min-h-screen max-h-auto text-slate-300 p-5"
 		>
-				<div className="flex items-center w-full justify-center">
+			<div className="flex items-center w-full justify-center">
 				<h2 className="text-4xl font-semibold uppercase my-5 font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
 					Projects
 				</h2>

@@ -7,9 +7,12 @@ export default function MyJourney() {
 			id="my-journey"
 			className="flex h-screen min-h-0 flex-col overflow-hidden p-5 text-slate-300"
 		>
-			<h2 className="mb-4 shrink-0 text-3xl font-semibold uppercase font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
-				My Journey
-			</h2>
+			<div className="flex items-center w-full justify-center">
+				<h2 className="text-4xl font-semibold uppercase my-5 font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
+					My Journey
+				</h2>
+				<div className="h-1 mx-3 bg-sky-200 w-full flex items-center border border-sky-200 shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]" />
+			</div>
 			<div className="relative min-h-0 flex-1">
 				<div className="h-full overflow-y-auto custom-scrollbar">
 					<ol className="relative ml-2 border-s border-gray-200 dark:border-gray-700">
