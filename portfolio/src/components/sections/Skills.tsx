@@ -38,7 +38,7 @@ export default function Skills() {
 			<div className="mx-auto grid w-full max-w-screen-2xl grid-cols-1 gap-x-12 gap-y-10 md:grid-cols-2">
 				{skillGroups.map(group => (
 					<div key={group.title}>
-						<h3 className="mb-5 text-xl font-bayon text-sky-300 md:text-2xl text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
+						<h3 className="mb-5 text-xl font-margarine uppercase text-sky-300 md:text-2xl text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
 							{group.title}
 						</h3>
 						<div className="flex flex-wrap gap-3">
