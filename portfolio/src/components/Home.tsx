@@ -88,8 +88,7 @@ export default function Home() {
 
 					<div>
 						<p className="text-3xl text-slate-300 m-auto font-pangolin tracking-wide">
-							A Full Stack Developer & endlessly curious builder who enjoys
-							challenging himself
+							Full-stack developer with a curiosity that rarely lets me sleep.
 						</p>
 					</div>
 				</div>
@@ -100,7 +99,7 @@ export default function Home() {
 					src={silhouette}
 					alt="Silhouette Stargazer on a Grassy Hill"
 					className="w-full h-auto absolute bottom-0 z-5"
-          draggable={false}
+					draggable={false}
 				/>
 				<div className="w-3/4 m-auto">
 					<About />
