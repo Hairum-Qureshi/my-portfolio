@@ -2,7 +2,7 @@
 	{
 		"date": "November 2026",
 		"title": "Rebuilt My High School Writers' Club Website",
-		"body": "Revisited one of my earliest projects and rebuilt it using the skills I had accumulated over the years. With custom authentication, PostgreSQL, and a redesigned user experience, the project became a personal reflection of how far I've come as a developer."
+		"body": "Revisited one of my earliest projects, rebuilding it from the ground up with years of accumulated knowledge and experience. From implementing custom authentication and integrating PostgreSQL and Redis to redesigning the user experience, the project served as a reminder of how far I've come since I first started programming."
 	},
 	{
 		"date": "October 2026",
