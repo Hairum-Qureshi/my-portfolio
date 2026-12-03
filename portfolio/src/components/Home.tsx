@@ -8,12 +8,20 @@ import Footer from "./Footer";
 import { ShootingStars } from "./ui/shooting-stars";
 import moon from "../assets/moon.png";
 import silhouette from "../assets/Silhouette Stargazer on a Grassy Hill.png";
+import MyJourney from "./sections/MyJourney";
 
 export default function Home() {
 	const [currentSection, setCurrentSection] = useState<string>("HEADER");
 
 	useEffect(() => {
-		const sectionIds = ["header", "about", "skills", "projects", "contact"];
+		const sectionIds = [
+			"header",
+			"about",
+			"my-journey",
+			"skills",
+			"projects",
+			"contact"
+		];
 
 		const updateCurrentSection = () => {
 			const viewportMidpoint = window.innerHeight / 2;
@@ -30,7 +38,7 @@ export default function Home() {
 
 				if (distance < closestDistance) {
 					closestDistance = distance;
-					closestSection = sectionId.toUpperCase();
+					closestSection = sectionId.replace(/-/g, " ").toUpperCase();
 				}
 			});
 
@@ -42,7 +50,7 @@ export default function Home() {
 				window.history.replaceState(
 					null,
 					"",
-					`${window.location.pathname}${closestSection === "HEADER" ? "" : `#${closestSection.toLowerCase()}`}`
+					`${window.location.pathname}${closestSection === "HEADER" ? "" : `#${closestSection.toLowerCase().replace(/ /g, "-")}`}`
 				);
 
 				return closestSection;
@@ -82,7 +90,9 @@ export default function Home() {
 				/>
 				<div className="w-2/3 mx-30 -mt-20">
 					<h3 className="text-white text-3xl font-pangolin">Hello, I'm</h3>
-					<h1 className="text-white text-9xl font-bold text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4] font-bayon">Hairum Qureshi</h1>
+					<h1 className="text-white text-9xl font-bold text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4] font-bayon">
+						Hairum Qureshi
+					</h1>
 					<div>
 						<p className="text-3xl text-slate-300 m-auto font-pangolin tracking-wide">
 							A full-stack developer with a curiosity that rarely lets me sleep.
@@ -100,6 +110,9 @@ export default function Home() {
 				/>
 				<div className="w-3/4 m-auto">
 					<About />
+				</div>
+				<div className="w-3/4 m-auto">
+					<MyJourney />
 				</div>
 				<div className="w-3/4 m-auto">
 					<Skills />
