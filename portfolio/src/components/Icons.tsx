@@ -186,7 +186,7 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 			{
 				name: "Render",
 				icon: <SiRender />,
-				tailwindColor: "text-violet-400"
+				tailwindColor: "text-white"
 			},
 			{
 				name: "Upstash",
