@@ -1,6 +1,7 @@
 import type { JSX } from "react/jsx-runtime";
 import { VscVscode } from "react-icons/vsc";
 import {
+	FaApple,
 	FaCss3Alt,
 	FaGitAlt,
 	FaGithub,
@@ -205,6 +206,11 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 			{
 				name: "GitHub",
 				icon: <FaGithub />,
+				tailwindColor: "text-white"
+			},
+			{
+				name: "MacOS",
+				icon: <FaApple />,
 				tailwindColor: "text-white"
 			},
 			{
