@@ -72,8 +72,11 @@ export default function Home() {
 			>
 				<img
 					src={moon}
-					className="w-60 h-60 object-cover absolute right-0 top-0 m-20"
+					className="w-60 h-60 object-cover absolute right-0 top-0 m-20 object-contain absolute right-0 top-0 m-20
+               drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]
+               drop-shadow-[0_0_40px_rgba(147,197,253,0.2)]"
 					draggable={false}
+					alt="Full Moon"
 				/>
 				<div>
 					<h3 className="text-white text-3xl">Hello, I'm</h3>
