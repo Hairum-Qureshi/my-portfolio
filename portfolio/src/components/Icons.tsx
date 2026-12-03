@@ -231,7 +231,7 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 			{
 				name: "Auth0",
 				icon: <SiAuth0 />,
-				tailwindColor: "text-orange-500"
+				tailwindColor: "text-white"
 			},
 			{
 				name: "Authentication",
