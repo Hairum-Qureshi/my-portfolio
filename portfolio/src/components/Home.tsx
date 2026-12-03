@@ -6,6 +6,7 @@ import Projects from "./sections/Projects";
 import Contact from "./sections/Contact";
 import Footer from "./Footer";
 import { ShootingStars } from "./ui/shooting-stars";
+import moon from "../assets/moon.png";
 
 export default function Home() {
 	const [currentSection, setCurrentSection] = useState<string>("HEADER");
@@ -69,6 +70,11 @@ export default function Home() {
 				className="flex items-center justify-center h-screen flex-col"
 				id="header"
 			>
+				<img
+					src={moon}
+					className="w-60 h-60 object-cover absolute right-0 top-0 m-20"
+					draggable={false}
+				/>
 				<div>
 					<h3 className="text-white text-3xl">Hello, I'm</h3>
 					<h1 className="text-white text-9xl font-bold">Hairum Qureshi</h1>
