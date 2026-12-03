@@ -1,127 +1,132 @@
 [
-  {
-  "date": "October 2026",
-  "title": "Started Learning Java and Spring Boot",
-  "body": "Revisited Java after several years and began exploring Spring Boot to expand my backend development toolkit beyond Node.js and NestJS. Drawn to its enterprise-oriented architecture and robust ecosystem, I saw this as an opportunity to challenge myself, step outside my comfort zone, and gain experience with a different approach to building scalable, maintainable backend applications."
-  },
-  {
-  "date": "September 2026",
-  "title": "Started Learning ORMs with Drizzle",
-  "body": "While learning PostgreSQL, I initially focused on writing raw SQL and intentionally avoided ORMs. After discovering Drizzle, I began using it as a way to work with PostgreSQL while continuing to learn the underlying database concepts, including table design, relationships, foreign keys, joins, and how to structure data efficiently."
-  },
-  {
-    "date": "September 2026",
-    "title": "Joined the CS+Social Good Software Engineering Internship",
-    "body": "Applied for and joined the CS+Social Good software engineering internship, giving me an opportunity to contribute to a real-world project while gaining experience working as part of a software engineering team."
-  },
-  {
-    "date": "August 2026",
-    "title": "Started Graduate Studies at the University of Delaware",
-    "body": "Began my first semester in the University of Delaware's Computer and Information Sciences graduate program, continuing to develop my software engineering foundation while exploring advanced topics in computer science, algorithms, and systems."
-  },
-  {
-    "date": "May 2026",
-    "title": "Graduated from the University of Delaware",
-    "body": "Graduated as a first-generation college student with a B.S. in Computer Science. My undergraduate experience gave me a strong foundation in computer science while allowing me to grow through full-stack development, personal projects, and hands-on experience."
-  },
-  {
-    "date": "March 2026",
-    "title": "Accepted into UD's Graduate CIS Program",
-    "body": "Was accepted into the University of Delaware's Computer and Information Sciences graduate program, giving me the opportunity to continue developing my software engineering skills and explore more advanced areas of computer science."
-  },
-  {
-    "date": "March 2026",
-    "title": "Attended HenHacks for the Second Time",
-    "body": "Returned to the University of Delaware's HenHacks hackathon for a second time, working with a team to build a full-stack application under a tight deadline. The experience strengthened my skills in rapid development, collaboration, Git, and problem-solving."
-  },
-  {
-    "date": "February 2026",
-    "title": "Deployed My First Full-Stack Monorepo",
-    "body": "Deployed my first full-stack application using a monorepo architecture, gaining experience organizing and deploying multiple parts of an application within a shared codebase."
-  },
-  {
-    "date": "January 2026",
-    "title": "Adopted NestJS for Personal Projects",
-    "body": "After learning NestJS in a full-stack software engineering course, I quickly became drawn to its structured and opinionated approach to backend development. I began adopting it in my personal projects, marking my transition away from Express.js."
-  },
-  {
-    "date": "September 2025",
-    "title": "Started Learning NestJS",
-    "body": "Built a full-stack group expense-splitting application using NestJS, Prisma, and Auth0 for Google authentication. This introduced me to NestJS's structured architecture and strengthened my understanding of building maintainable backend applications."
-  },
-  {
-    "date": "September 2025",
-    "title": "Began My Senior Capstone and Internship Search",
-    "body": "Started my senior capstone project while searching for internships focused on full-stack software development. I wanted to complement my academic experience with practical experience building software in a professional environment."
-  },
-  {
-    "date": "May 2025",
-    "title": "Shifted Toward Independent Development",
-    "body": "Began placing greater emphasis on independent development through personal projects and career preparation. This period helped me become more comfortable learning new technologies on my own, solving problems without step-by-step instruction, and consistently building outside the classroom."
-  },
-  {
-    "date": "August 2024",
-    "title": "Deployed My First MERN Application",
-    "body": "Built and deployed an anonymous note-posting application using the MERN stack and Vercel. This marked my first experience taking a full-stack application from development all the way to production."
-  },
-  {
-    "date": "May 2024",
-    "title": "Adopted Tailwind CSS",
-    "body": "Moved from vanilla CSS to Tailwind CSS, learning how utility-first styling could speed up development while improving consistency and maintainability across my applications."
-  },
-  {
-    "date": "March 2024",
-    "title": "Attended My First Hackathon: HenHacks",
-    "body": "Participated in the University of Delaware's HenHacks hackathon for the first time. Working under a tight deadline taught me how to brainstorm, collaborate, use GitHub and branching effectively, and contribute to a shared codebase."
-  },
-  {
-    "date": "January 2024",
-    "title": "Adopted TypeScript",
-    "body": "Transitioned from JavaScript to TypeScript in my projects, developing a stronger appreciation for type safety, maintainability, and scalability in modern web applications."
-  },
-  {
-    "date": "August 2023",
-    "title": "Started Working in UD's CS Department",
-    "body": "Became a teaching assistant for the University of Delaware's Computer Science department and joined the Lerner College of Business and Economics Tech Deck as a technical support assistant. These roles strengthened my communication, troubleshooting, and problem-solving skills alongside my technical development."
-  },
-  {
-    "date": "December 2022",
-    "title": "Started Learning React",
-    "body": "Began exploring component-based development with React. Concepts such as state, props, and hooks were initially challenging, but learning how they worked together gave me a much deeper understanding of how modern frontend applications are structured."
-  },
-  {
-    "date": "August 2022",
-    "title": "Started Studying Computer Science at UD",
-    "body": "Started my Computer Science degree at the University of Delaware, gaining formal exposure to computer science theory, algorithms, data structures, and low-level programming. The coursework challenged me to think beyond simply building applications and gave me a stronger technical foundation."
-  },
-  {
-    "date": "January 2022",
-    "title": "Deepened My MongoDB Knowledge",
-    "body": "Dove deeper into MongoDB, learning about data modeling, schema design with Mongoose, CRUD operations, and integrating databases into full-stack applications."
-  },
-  {
-    "date": "January 2022",
-    "title": "Explored Full-Stack Development",
-    "body": "Started combining MongoDB, Express, React, and Node.js to build small applications. This marked the beginning of my transition from learning individual technologies to thinking about how the pieces of a full-stack application work together."
-  },
-  {
-    "date": "January 2022",
-    "title": "Took My First Steps into Backend Development",
-    "body": "Dove into Node.js and Express and began building APIs, learning how backend services connect frontend applications to databases and other sources of real-world data. This expanded my development experience beyond frontend-focused projects."
-  },
-  {
-    "date": "March 2020",
-    "title": "Accelerated My Learning During the Pandemic",
-    "body": "Used the pandemic as an opportunity to deepen my JavaScript skills and rebuild my club website from scratch. This period taught me the value of experimentation, iteration, and learning independently."
-  },
-  {
-    "date": "September 2019",
-    "title": "Built My First Major Project",
-    "body": "Built a website for my high school club using HTML, CSS, JavaScript, and Firebase. This was my first experience connecting a frontend application to a backend database and gave me my first taste of building something beyond a static website."
-  },
-  {
-    "date": "June 2019",
-    "title": "Started Learning Web Development",
-    "body": "Began experimenting with HTML, CSS, and JavaScript through YouTube tutorials and simple static websites. This was the beginning of my journey into software development."
-  }
+	{
+		"date": "November 2026",
+		"title": "Rebuilt My High School Writers' Club Website",
+		"body": "Revisited one of my earliest projects and rebuilt it using the skills I had accumulated over the years. With custom authentication, PostgreSQL, and a redesigned user experience, the project became a personal reflection of how far I've come as a developer."
+	},
+	{
+		"date": "October 2026",
+		"title": "Started Exploring Java and Spring Boot",
+		"body": "Returned to Java after several years and began exploring Spring Boot to broaden my backend development experience beyond Node.js and NestJS. I wanted to challenge myself by working within an unfamiliar ecosystem and exploring a different approach to backend architecture."
+	},
+	{
+		"date": "September 2026",
+		"title": "Explored Drizzle ORM",
+		"body": "After intentionally learning PostgreSQL through raw SQL, I began experimenting with Drizzle ORM. This allowed me to simplify database interactions while continuing to strengthen my understanding of relational databases, relationships, and data modeling."
+	},
+	{
+		"date": "September 2026",
+		"title": "Joined the CS+Social Good Internship",
+		"body": "Joined the CS+Social Good software engineering internship, where I gained the opportunity to contribute to a real-world project, collaborate with other developers, and apply my technical knowledge beyond personal and academic projects."
+	},
+	{
+		"date": "August 2026",
+		"title": "Started Graduate School at UD",
+		"body": "Began my graduate studies in Computer and Information Sciences at the University of Delaware, furthering my education in software engineering while exploring advanced concepts in algorithms, systems, and computer science."
+	},
+	{
+		"date": "May 2026",
+		"title": "Graduated as a First-Generation College Student",
+		"body": "Earned my B.S. in Computer Science from the University of Delaware as a first-generation college graduate. Four years of coursework, personal projects, and collaborative experiences helped shape both my technical foundation and my identity as a developer."
+	},
+	{
+		"date": "March 2026",
+		"title": "Accepted into UD's Graduate CIS Program",
+		"body": "Received my acceptance into the University of Delaware's Computer and Information Sciences graduate program, marking the beginning of the next chapter in my academic and software engineering journey."
+	},
+	{
+		"date": "March 2026",
+		"title": "Returned to HenHacks",
+		"body": "Participated in HenHacks for the second time, collaborating with a team to build a full-stack application under a tight deadline. It was an opportunity to put my growing technical skills into practice while becoming a more effective teammate."
+	},
+	{
+		"date": "February 2026",
+		"title": "Deployed My First Full-Stack Monorepo",
+		"body": "Successfully deployed my first full-stack monorepo, learning how to organize, maintain, and deploy multiple parts of an application within a shared codebase. This encouraged me to think more intentionally about project structure."
+	},
+	{
+		"date": "January 2026",
+		"title": "Transitioned from Express.js to NestJS",
+		"body": "After being introduced to NestJS through coursework, I grew to appreciate its structured and opinionated architecture. I began adopting it in my personal projects, marking a shift toward more intentional and maintainable backend development."
+	},
+	{
+		"date": "September 2025",
+		"title": "Discovered NestJS",
+		"body": "Built a full-stack expense-splitting application using NestJS, Prisma, and Auth0. The experience introduced me to a more structured approach to backend development and sparked what would become a lasting interest in NestJS."
+	},
+	{
+		"date": "September 2025",
+		"title": "Began My Senior Capstone",
+		"body": "Entered my final undergraduate year, beginning my senior capstone while actively pursuing software engineering internships. I wanted to bridge the gap between academic knowledge and professional software development."
+	},
+	{
+		"date": "May 2025",
+		"title": "Became a More Independent Developer",
+		"body": "Started dedicating more time to personal projects and independent learning. I became increasingly comfortable exploring unfamiliar technologies, working through problems without tutorials, and turning my own ideas into functional applications."
+	},
+	{
+		"date": "August 2024",
+		"title": "Deployed My First MERN Application",
+		"body": "Built and deployed an anonymous note-posting application using the MERN stack and Vercel. Seeing an application I had built from scratch become accessible on the web was a rewarding milestone in my full-stack development journey."
+	},
+	{
+		"date": "May 2024",
+		"title": "Adopted Tailwind CSS",
+		"body": "Transitioned from traditional CSS to Tailwind CSS, discovering how utility-first styling could simplify frontend development and help me build more consistent, maintainable interfaces."
+	},
+	{
+		"date": "March 2024",
+		"title": "Attended My First Hackathon",
+		"body": "Participated in HenHacks at the University of Delaware. Building alongside other developers under a tight deadline introduced me to collaborative development, Git workflows, and the challenges of turning an idea into a working application in a limited amount of time."
+	},
+	{
+		"date": "January 2024",
+		"title": "Transitioned to TypeScript",
+		"body": "Began replacing JavaScript with TypeScript in my projects. What initially felt like additional complexity quickly became something I appreciated for its type safety, developer experience, and ability to make larger codebases easier to maintain."
+	},
+	{
+		"date": "August 2023",
+		"title": "Became a Teaching Assistant and Technical Support Assistant",
+		"body": "Joined UD's Computer Science department as a teaching assistant and the Lerner College Tech Deck as a technical support assistant. Both roles helped me grow beyond writing code by strengthening my communication, troubleshooting, and problem-solving skills."
+	},
+	{
+		"date": "December 2022",
+		"title": "Started Learning React",
+		"body": "Began exploring component-based frontend development with React. Although concepts like state, props, and hooks initially challenged me, understanding how they worked together changed the way I approached building user interfaces."
+	},
+	{
+		"date": "August 2022",
+		"title": "Started My Computer Science Degree",
+		"body": "Began studying Computer Science at the University of Delaware. After years of independently learning web development, I was introduced to the theoretical foundations behind programming, including algorithms, data structures, and low-level programming."
+	},
+	{
+		"date": "January 2022",
+		"title": "Dove Deeper into MongoDB",
+		"body": "Expanded my understanding of MongoDB through data modeling, Mongoose schemas, and CRUD operations. I became increasingly interested in how applications store, organize, and retrieve their data."
+	},
+	{
+		"date": "January 2022",
+		"title": "Explored the MERN Stack",
+		"body": "Began exploring how MongoDB, Express, React, and Node.js could work together to create full-stack applications. I was no longer just learning individual technologies, but beginning to understand how an entire application fits together."
+	},
+	{
+		"date": "January 2022",
+		"title": "Took My First Steps into Backend Development",
+		"body": "Discovered Node.js and Express.js and began experimenting with building APIs. Learning what happens behind the user interface opened up an entirely new side of web development that would eventually become one of my greatest technical interests."
+	},
+	{
+		"date": "March 2020",
+		"title": "Turned Lockdown into a Learning Opportunity",
+		"body": "Spent much of the pandemic improving my JavaScript skills and rebuilding my high school club website from scratch. With more time to experiment, I discovered how rewarding independent learning and building something of my own could be."
+	},
+	{
+		"date": "September 2019",
+		"title": "Built My First Major Project",
+		"body": "Created a website for my high school club using HTML, CSS, JavaScript, and Firebase. It was my first experience building something for an actual purpose beyond following tutorials, and my first introduction to connecting a website to a database."
+	},
+	{
+		"date": "June 2019",
+		"title": "Where It All Began",
+		"body": "Started teaching myself HTML, CSS, and JavaScript through YouTube tutorials and small experiments. What began as simple curiosity about how websites were made eventually grew into a passion for software development."
+	}
 ]
