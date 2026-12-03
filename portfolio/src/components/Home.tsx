@@ -88,7 +88,7 @@ export default function Home() {
 
 					<div>
 						<p className="text-3xl text-slate-300 m-auto font-pangolin tracking-wide">
-							Full-stack developer with a curiosity that rarely lets me sleep.
+							A Full-stack developer with a curiosity that rarely lets me sleep.
 						</p>
 					</div>
 				</div>
