@@ -11,7 +11,7 @@ export default function About() {
 				<h2 className="mb-4 shrink-0 text-xl font-semibold uppercase font-mono">
 					About
 				</h2>
-				<div className="min-h-0 flex-1 overflow-y-auto pr-4">
+				<div className="min-h-0 flex-1 overflow-y-auto custom-scrollbar pr-4">
 					<p className="text-lg font-pangolin font-semibold">
 						Hi, I'm Hairum, a full-stack developer and computer science graduate
 						student who enjoys building applications and understanding how the
@@ -59,7 +59,7 @@ export default function About() {
 					My Journey
 				</h2>
 				<div className="relative min-h-0 flex-1">
-					<div className="h-full overflow-y-auto">
+					<div className="h-full overflow-y-auto custom-scrollbar">
 						<ol className="relative ml-2 border-s border-gray-200 dark:border-gray-700 break-normal">
 							{timeline.map((item, index) => (
 								<TimelineSection
