@@ -2,6 +2,7 @@ import type { JSX } from "react/jsx-runtime";
 import { VscVscode } from "react-icons/vsc";
 import {
 	FaApple,
+	FaMarkdown,
 	FaCss3Alt,
 	FaGitAlt,
 	FaGithub,
@@ -32,7 +33,6 @@ import {
 	SiGooglegemini,
 	SiUpstash
 } from "react-icons/si";
-
 import {
 	LuBrain,
 	LuCable,
@@ -50,8 +50,12 @@ import {
 	LuShuffle,
 	LuUsers,
 	LuWebhook,
-	LuZap
+	LuZap,
+	LuLockKeyhole,
+	LuListChecks
 } from "react-icons/lu";
+import { BsOpenai } from "react-icons/bs";
+import { GoCopilot } from "react-icons/go";
 
 type Skill = {
 	name: string;
@@ -61,7 +65,7 @@ type Skill = {
 
 export const skillGroups: { title: string; skills: Skill[] }[] = [
 	{
-		title: "Languages",
+		title: "Languages & Markup",
 		skills: [
 			{
 				name: "JavaScript",
@@ -97,17 +101,32 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 				name: "CSS",
 				icon: <FaCss3Alt />,
 				tailwindColor: "text-blue-500"
+			},
+			{
+				name: "Markdown",
+				icon: <FaMarkdown />,
+				tailwindColor: "text-gray-500"
 			}
 		]
 	},
 	{
-		title: "Frameworks & Libraries",
+		title: "Frontend Development",
 		skills: [
 			{
 				name: "React",
 				icon: <FaReact />,
 				tailwindColor: "text-cyan-400"
 			},
+			{
+				name: "Tailwind CSS",
+				icon: <SiTailwindcss />,
+				tailwindColor: "text-sky-400"
+			}
+		]
+	},
+	{
+		title: "Backend Development",
+		skills: [
 			{
 				name: "NestJS",
 				icon: <SiNestjs />,
@@ -129,24 +148,34 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 				tailwindColor: "text-green-500"
 			},
 			{
-				name: "Tailwind CSS",
-				icon: <SiTailwindcss />,
+				name: "REST APIs",
+				icon: <LuWebhook />,
+				tailwindColor: "text-blue-400"
+			},
+			{
+				name: "WebSockets",
+				icon: <LuCable />,
+				tailwindColor: "text-violet-400"
+			},
+			{
+				name: "Authentication",
+				icon: <LuShieldCheck />,
+				tailwindColor: "text-emerald-400"
+			},
+			{
+				name: "Authorization",
+				icon: <LuLockKeyhole />,
+				tailwindColor: "text-emerald-400"
+			},
+			{
+				name: "Input Validation",
+				icon: <LuListChecks />,
 				tailwindColor: "text-sky-400"
-			},
-			{
-				name: "Drizzle ORM",
-				icon: <SiDrizzle />,
-				tailwindColor: "text-lime-400"
-			},
-			{
-				name: "Mongoose",
-				icon: <SiMongoose />,
-				tailwindColor: "text-red-500"
 			}
 		]
 	},
 	{
-		title: "Databases & Infrastructure",
+		title: "Databases & Data Management",
 		skills: [
 			{
 				name: "PostgreSQL",
@@ -163,6 +192,31 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 				icon: <SiRedis />,
 				tailwindColor: "text-red-500"
 			},
+			{
+				name: "Drizzle ORM",
+				icon: <SiDrizzle />,
+				tailwindColor: "text-lime-400"
+			},
+			{
+				name: "Mongoose",
+				icon: <SiMongoose />,
+				tailwindColor: "text-red-500"
+			},
+			{
+				name: "Database Modeling",
+				icon: <LuDatabase />,
+				tailwindColor: "text-sky-400"
+			},
+			{
+				name: "Caching",
+				icon: <LuZap />,
+				tailwindColor: "text-yellow-400"
+			}
+		]
+	},
+	{
+		title: "Cloud & Managed Services",
+		skills: [
 			{
 				name: "Firebase",
 				icon: <SiFirebase />,
@@ -192,11 +246,16 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 				name: "Upstash",
 				icon: <SiUpstash />,
 				tailwindColor: "text-lime-400"
+			},
+			{
+				name: "Auth0",
+				icon: <SiAuth0 />,
+				tailwindColor: "text-white"
 			}
 		]
 	},
 	{
-		title: "Tools & Development",
+		title: "Development Tools & Architecture",
 		skills: [
 			{
 				name: "Git",
@@ -209,59 +268,44 @@ export const skillGroups: { title: string; skills: Skill[] }[] = [
 				tailwindColor: "text-white"
 			},
 			{
-				name: "MacOS",
-				icon: <FaApple />,
-				tailwindColor: "text-white"
-			},
-			{
 				name: "VS Code",
 				icon: <VscVscode />,
 				tailwindColor: "text-blue-500"
 			},
 			{
-				name: "REST APIs",
-				icon: <LuWebhook />,
-				tailwindColor: "text-blue-400"
-			},
-			{
-				name: "WebSocket",
-				icon: <LuCable />,
-				tailwindColor: "text-violet-400"
-			},
-			{
-				name: "Auth0",
-				icon: <SiAuth0 />,
+				name: "macOS",
+				icon: <FaApple />,
 				tailwindColor: "text-white"
-			},
-			{
-				name: "Authentication",
-				icon: <LuShieldCheck />,
-				tailwindColor: "text-emerald-400"
-			},
-			{
-				name: "Database Modeling",
-				icon: <LuDatabase />,
-				tailwindColor: "text-sky-400"
-			},
-			{
-				name: "Caching",
-				icon: <LuZap />,
-				tailwindColor: "text-yellow-400"
 			},
 			{
 				name: "Monorepos",
 				icon: <LuFolderTree />,
 				tailwindColor: "text-indigo-400"
-			},
-			{
-				name: "Gemini API",
-				icon: <SiGooglegemini />,
-				tailwindColor: "text-purple-400"
 			}
 		]
 	},
 	{
-		title: "Design & Collaboration",
+		title: "AI & Developer Productivity",
+		skills: [
+			{
+				name: "Gemini API",
+				icon: <SiGooglegemini />,
+				tailwindColor: "text-purple-400"
+			},
+			{
+				name: "ChatGPT",
+				icon: <BsOpenai />,
+				tailwindColor: "text-white"
+			},
+			{
+				name: "GitHub Copilot",
+				icon: <GoCopilot />,
+				tailwindColor: "text-white"
+			}
+		]
+	},
+	{
+		title: "Methodologies & Collaboration",
 		skills: [
 			{
 				name: "Agile Methodology",
