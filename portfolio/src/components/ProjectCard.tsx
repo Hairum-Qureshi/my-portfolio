@@ -1,10 +1,13 @@
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
+import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function ProjectCard({
   project,
 }: {
   project: {
     name: string;
+    slug: string;
     description: string;
     tools: string[];
     github: string;
@@ -33,6 +36,18 @@ export default function ProjectCard({
               </span>
             ))}
           </div>
+
+          <Link
+            to={`/projects/${project.slug}`}
+            aria-label={`Read more about ${project.name}`}
+            className="group/link mt-4 inline-flex w-fit items-center gap-2 rounded-sm font-mono text-sm text-sky-400 transition-colors hover:text-sky-300 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-sky-400"
+          >
+            Read more
+            <ArrowRight
+              aria-hidden="true"
+              className="size-4 transition-transform group-hover/link:translate-x-1"
+            />
+          </Link>
         </div>
 
         <div className="flex shrink-0 items-center gap-2">
