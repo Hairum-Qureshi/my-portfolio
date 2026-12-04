@@ -8,6 +8,7 @@ import { SiDrizzle } from "react-icons/si";
 import { SiRedis } from "react-icons/si";
 import { skillGroups } from "../Icons";
 import Pill from "../Pill";
+import { GitHubCalendar } from "react-github-calendar";
 
 export default function Skills() {
 	return (
@@ -30,6 +31,20 @@ export default function Skills() {
 					<Squircle text="NeonDB" icon={<SiNeon />} />
 					<Squircle text="Drizzle" icon={<SiDrizzle />} />
 					<Squircle text="Redis" icon={<SiRedis />} />
+				</div>
+			</div>
+			<div className="mx-auto my-10 w-full max-w-5xl overflow-x-auto rounded-xl border border-slate-800 bg-slate-900/40 p-5 sm:p-8 custom-scrollbar">
+				<p className="mb-5 text-center font-mono text-sm text-slate-400">
+					My current GitHub stats:
+				</p>
+				<div className="flex justify-center">
+					<GitHubCalendar
+						username="Hairum-Qureshi"
+						colorScheme="dark"
+						blockSize={12}
+						blockMargin={4}
+						fontSize={12}
+					/>
 				</div>
 			</div>
 			<h2 className="my-12 text-center text-4xl font-semibold uppercase font-bayon text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4]">
