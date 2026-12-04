@@ -2,6 +2,7 @@ import { Navigate, useParams } from "react-router-dom";
 import type { MDXContent } from "mdx/types";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { HashLink } from "react-router-hash-link";
+import { useEffect } from "react";
 
 const projects = import.meta.glob<MDXContent>("../projects/*.mdx", {
 	eager: true,
@@ -10,6 +11,11 @@ const projects = import.meta.glob<MDXContent>("../projects/*.mdx", {
 
 export default function Project() {
 	const { "project-name": projectName } = useParams();
+	
+	useEffect(() => {
+		window.scrollTo(0, 0);
+	}, [projectName]);
+
 	const MDX_PROJECT_FILES = [
 		"anonymous-notes",
 		"career-helpi",
