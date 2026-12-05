@@ -23,7 +23,7 @@ export default function Skills() {
 				<p className="text-center font-pangolin italic text-slate-500">
 					These are the technologies I frequently use in my personal projects!
 				</p>
-				<div className="flex my-4 space-x-3 justify-center">
+				<div className="grid grid-cols-3 sm:grid-cols-4 lg:flex gap-3 my-4 justify-items-center justify-center">
 					<Squircle text="React" icon={<FaReact />} />
 					<Squircle text="TailwindCSS" icon={<SiTailwindcss />} />
 					<Squircle text="Nest.js" icon={<SiNestjs />} />
