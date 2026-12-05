@@ -52,9 +52,9 @@ export default function Contact() {
 				Let's connect!
 			</h1>
 
-			<div className="my-3 flex flex-col gap-5 md:flex-row">
+			<div className="my-3 flex lg:flex-row gap-5 flex-col">
 				{/* Contact Information */}
-				<div className="w-full rounded-xl border border-slate-800 bg-slate-950 p-6 shadow-xl md:w-1/2 md:p-8">
+				<div className="w-full rounded-xl border border-slate-800 bg-slate-950 p-6 shadow-xl lg:w-1/2 lg:p-8">
 					<div className="mb-8">
 						<h2 className="font-mono text-3xl font-semibold text-white">
 							Contact Information
@@ -149,7 +149,7 @@ export default function Contact() {
 				</div>
 
 				{/* Contact Form */}
-				<div className="w-full rounded-xl border border-slate-800 bg-slate-950 p-6 shadow-xl md:w-1/2 md:p-8">
+				<div className="w-full rounded-xl border border-slate-800 bg-slate-950 p-6 shadow-xl lg:w-1/2 md:p-8">
 					<div className="mb-8">
 						<div className="flex items-center gap-3">
 							<IoMdMail className="text-2xl text-sky-400" />
