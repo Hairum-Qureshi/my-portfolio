@@ -50,10 +50,10 @@ export default function About() {
 								every time they use it.
 								<br />
 								<br />
-								Outside of programming, I enjoy reading, writing, practicing
-								Urdu, collecting foreign currency, and occasionally revisiting
-								hobbies like astrophotography and badminton. And, of course,
-								sometimes I actually remember to get some sleep.
+								Outside of programming, I enjoy reading, writing, and
+								occasionally revisiting hobbies like astrophotography and
+								badminton. And, of course, sometimes I actually remember to get
+								some sleep.
 							</p>
 						</div>
 					</div>
