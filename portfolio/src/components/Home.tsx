@@ -81,14 +81,14 @@ export default function Home() {
 			>
 				<img
 					src={moon}
-					className="w-60 h-60 object-contain absolute right-0 top-0 m-20
+					className="lg:w-60 lg:h-60 w-50 h-50 sm:w-40 sm:h-40 object-contain absolute right-0 top-0 lg:m-20 m-10 sm:block lg:block md:block hidden
                drop-shadow-[0_0_15px_rgba(255,255,255,0.3)]
                drop-shadow-[0_0_40px_rgba(147,197,253,0.2)] brightness-90 contrast-110
            drop-shadow-[0_0_12px_rgba(255,255,255,0.25)]"
 					draggable={false}
 					alt="Full Moon"
 				/>
-				<div className="w-2/3 mx-30 -mt-20">
+				<div className="lg:w-2/3 mx-20 -mt-20 md:justify-center md:layout">
 					<h3 className="text-white text-3xl font-pangolin">Hello, I'm</h3>
 					<h1 className="text-white text-9xl font-bold text-shadow-[0_0_10px_#06b6d4,0_0_25px_#06b6d4] font-bayon">
 						Hairum Qureshi
@@ -100,7 +100,6 @@ export default function Home() {
 					</div>
 				</div>
 			</ShootingStars>
-			{/* <div className="bg-linear-to-b from-[#07081f] to-[#020711] h-10" /> */}
 			<div>
 				<img
 					src={silhouette}
