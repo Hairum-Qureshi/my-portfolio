@@ -1,6 +1,7 @@
 [
   {
     "name": "Divvy Up",
+    "slug": "divvy-up",
     "description": "A full-stack expense-sharing app for creating groups, tracking shared expenses, and calculating who owes whom. Built as a monorepo for an Advanced Web Technologies course.",
     "tools": [
       "React",
@@ -16,6 +17,7 @@
   },
   {
     "name": "Diary App",
+    "slug": "diary-app",
     "description": "A full-stack diary app with user authentication and CRUD functionality for creating, editing, and managing private journal entries.",
     "tools": ["React", "NestJS", "TypeScript", "Tailwind CSS", "MongoDB"],
     "github": "https://github.com/Hairum-Qureshi/diary-app",
@@ -23,6 +25,7 @@
   },
   {
     "name": "Anonymous Notes",
+    "slug": "anonymous-notes",
     "description": "A MERN-stack platform where users can create accounts and anonymously share thoughts, feelings, and personal notes.",
     "tools": ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS"],
     "github": "https://github.com/Hairum-Qureshi/mern-crud-notes-app",
@@ -30,6 +33,7 @@
   },
   {
     "name": "Halalsters",
+    "slug": "halalsters",
     "description": "A responsive single-page website built for a small homemade food business to showcase its menu, services, and offerings.",
     "tools": ["React", "Tailwind CSS"],
     "github": "https://github.com/Hairum-Qureshi/halalsters-website",
@@ -37,6 +41,7 @@
   },
   {
     "name": "SA Accounting & Tax Solutions",
+    "slug": "sa-accounting-and-tax-solutions",
     "description": "A responsive single-page business website I made for my dad and his friend's accounting and tax service, showcasing its services and providing visitors with an easy way to get in touch.",
     "tools": ["React", "Tailwind CSS"],
     "github": "https://github.com/Hairum-Qureshi/sa-and-qureshi-accounting-website",
@@ -44,6 +49,7 @@
   },
   {
     "name": "Developer Showcase",
+    "slug": "developer-showcase",
     "description": "A full-stack developer community for showcasing projects, requesting feedback, recruiting collaborators, and connecting with other builders. Built with raw PostgreSQL queries to strengthen my SQL and relational database design skills.",
     "tools": [
       "React",
@@ -58,6 +64,7 @@
   },
   {
     "name": "Tale Weaver",
+    "slug": "taleweaver",
     "description": "A real-time collaborative role-playing platform where users can post story ideas, connect with writers, and turn responses into live role-play conversations with notifications.",
     "tools": [
       "React",
@@ -72,6 +79,7 @@
   },
   {
     "name": "Case By Case",
+    "slug": "case-by-case",
     "description": "A courtroom-themed educational game made in my Educational Game Development class that teaches introductory CS students how to identify effective test cases, uncover bugs, and understand why good software testing matters.",
     "tools": ["Phaser.js", "React", "CSS", "HTML"],
     "github": "https://github.com/Hairum-Qureshi/final-project-pink",

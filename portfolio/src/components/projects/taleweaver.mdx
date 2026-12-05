@@ -1,0 +1,131 @@
+export const metadata = {
+	title: "TaleWeaver",
+	slug: "taleweaver",
+	description:
+		"A real-time, collaborative storytelling platform designed to make finding writing partners and creating stories together simpler.",
+	type: "Personal Project",
+	status: "In Active Development",
+	technologies: [
+		"TypeScript",
+		"React",
+		"Vite",
+		"Tailwind CSS",
+		"NestJS",
+		"MongoDB",
+		"Socket.IO",
+		"Turborepo",
+		"JWT",
+		"OAuth 2.0",
+		"Vercel",
+		"Render"
+	],
+	liveUrl: "https://www.taleweaver-roleplays.com/"
+};
+
+# TaleWeaver
+
+_A space for writers to find one another, share ideas, and turn conversations into stories._
+
+[Visit TaleWeaver](https://www.taleweaver-roleplays.com/) · [Updates & Changelog](https://www.taleweaver-roleplays.com/updates-changelog)
+
+## The Idea Behind TaleWeaver
+
+TaleWeaver is a full-stack, chat-based role-playing platform built around a simple idea: collaborative storytelling should be about writing, not navigating complicated interfaces.
+
+Many traditional role-playing platforms introduce a considerable amount of setup before two writers can even begin a story. I wanted to explore a different approach — one where users could post an advertisement, connect with another writer, and begin writing together without lengthy profiles or mandatory character sheets getting in the way.
+
+The project brings together creative writing and my interest in full-stack development, particularly the backend systems that make real-time interactions possible.
+
+## What TaleWeaver Offers
+
+- **Role-play advertisements:** A straightforward way for writers to describe the stories and writing partners they are looking for.
+- **Real-time messaging:** A chat-first environment where conversations can naturally develop into collaborative stories.
+- **Google and Discord sign-in:** OAuth integrations that reduce friction when getting started.
+- **A focused user experience:** A modern interface that prioritizes writing over unnecessary complexity.
+
+Optional character bios and story planning are part of the broader product vision, allowing writers to add depth without making it a requirement.
+
+## Technology Stack
+
+| Area                  | Technologies                             |
+| --------------------- | ---------------------------------------- |
+| Frontend              | React, TypeScript, Vite, Tailwind CSS    |
+| Backend               | NestJS, Node.js, TypeScript              |
+| Database              | MongoDB                                  |
+| Communication         | REST APIs, Socket.IO, WebSockets         |
+| Authentication        | JWT, Google OAuth 2.0, Discord OAuth 2.0 |
+| Email integration     | Resend                                   |
+| Repository management | npm workspaces, Turborepo                |
+| Deployment            | Vercel, Render                           |
+
+## Engineering & Architecture
+
+### Organizing the Application as a Monorepo
+
+I chose a monorepo architecture to keep the frontend and backend within a single repository while maintaining clear boundaries between them. Both applications have their own responsibilities and environment configurations, with a shared workspace and a single dependency lockfile.
+
+```text
+taleweaver/
+├── apps/
+│   ├── backend/       # NestJS API and real-time services
+│   └── frontend/      # React, Vite, and Tailwind CSS
+├── packages/          # Reserved for optional shared packages
+├── package.json
+├── package-lock.json
+└── turbo.json
+```
+
+Turborepo provides a foundation for coordinating tasks across the workspace. The structure also leaves room for shared types, utilities, or other packages as the application grows, without requiring them prematurely.
+
+### Building a Hybrid REST and WebSocket API
+
+One of the most interesting aspects of TaleWeaver is that it requires more than a conventional request-response API. A collaborative writing platform needs to support communication that feels immediate.
+
+I use REST APIs for conventional application operations and Socket.IO for real-time chat and events. This separation allows the application to use the communication model that best suits each responsibility rather than forcing every interaction through a single transport.
+
+NestJS provides a structured foundation for separating application logic from HTTP and WebSocket transport concerns. Maintaining those boundaries is an important architectural goal as the platform evolves.
+
+### Authentication and External Integrations
+
+TaleWeaver supports authentication through Google and Discord using OAuth 2.0, alongside JWT-based authentication within the application.
+
+The frontend initiates the sign-in process, while the backend handles provider-specific verification or authorization-code exchange. Sensitive OAuth credentials remain in the backend environment rather than being exposed to the client.
+
+Integrating multiple authentication providers gave me an opportunity to work with external APIs, understand OAuth flows, and think more carefully about the boundary between client-side and server-side authentication responsibilities.
+
+The backend also includes configuration for MongoDB persistence and Resend email integration.
+
+## Deployment Strategy
+
+Rather than hosting the entire application on a single platform, I chose a split deployment strategy based on the runtime requirements of each application.
+
+| Application | Platform | Reason |
+| --- | --- | --- |
+| React frontend | Vercel | Static frontend hosting and automated deployments |
+| NestJS backend | Render | A persistent Node.js runtime suitable for long-lived Socket.IO connections |
+
+This was particularly important because the real-time messaging layer depends on persistent connections, which do not fit the execution model of conventional short-lived serverless functions.
+
+The current deployment also uses a scheduled request every ten minutes to help mitigate backend cold starts on Render's free tier. This is a practical development-stage measure rather than a substitute for dedicated, always-on infrastructure.
+
+## What I Learned
+
+TaleWeaver has been an opportunity to explore software engineering beyond building individual features. It has encouraged me to consider how architectural choices, authentication, communication protocols, deployment environments, and user experience influence one another.
+
+Some of the most valuable areas of learning have been:
+
+- Organizing a full-stack TypeScript application within a monorepo.
+- Combining REST APIs with real-time, event-driven communication.
+- Integrating third-party OAuth providers into a backend application.
+- Choosing deployment infrastructure based on application requirements.
+- Designing around a clear product philosophy rather than adding complexity for its own sake.
+
+The project reflects the kind of development I enjoy most: taking an idea, exploring the systems needed to bring it to life, and gradually improving the application as my understanding grows.
+
+## Where It Stands Today
+
+TaleWeaver is deployed and remains under active development. I continue to approach it as an evolving project, with an emphasis on clean architectural boundaries, a focused writing experience, and a foundation that can accommodate future features.
+
+For me, TaleWeaver is both a creative project and an ongoing opportunity to become a more thoughtful full-stack developer.
+
+[Explore the live application](https://www.taleweaver-roleplays.com/) or [follow its development through the changelog](https://www.taleweaver-roleplays.com/updates-changelog).
