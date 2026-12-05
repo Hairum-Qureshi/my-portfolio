@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import Navigation from "./Navigation";
+import Navigation from "./navigation/Navigation";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
 import Projects from "./sections/Projects";
@@ -69,7 +69,7 @@ export default function Home() {
 
 	return (
 		<div className="min-h-screen max-h-auto bg-gray-950">
-			<div className="absolute z-10">
+			<div className="absolute z-10 hidden lg:block">
 				<Navigation
 					currentSection={currentSection}
 					onSectionChange={setCurrentSection}
