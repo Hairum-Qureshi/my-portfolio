@@ -11,6 +11,7 @@ export default function MobileNavigation() {
 		{ name: "MY JOURNEY", href: "#my-journey" },
 		{ name: "SKILLS", href: "#skills" },
 		{ name: "PROJECTS", href: "#projects" },
+		{ name: "MY CORNER", href: "#my-corner" },
 		{ name: "CONTACT", href: "#contact" }
 	];
 

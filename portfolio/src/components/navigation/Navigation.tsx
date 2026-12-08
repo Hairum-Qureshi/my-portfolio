@@ -14,6 +14,7 @@ export default function Navigation({
 		"ABOUT",
 		"MY JOURNEY",
 		"SKILLS",
+		"MY CORNER",
 		"PROJECTS",
 		"CONTACT"
 	];
