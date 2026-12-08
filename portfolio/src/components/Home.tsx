@@ -9,6 +9,7 @@ import { ShootingStars } from "./ui/shooting-stars";
 import moon from "../assets/moon.png";
 import silhouette from "../assets/Silhouette Stargazer on a Grassy Hill.png";
 import MyJourney from "./sections/MyJourney";
+import MyCorner from "./sections/MyCorner";
 
 export default function Home() {
 	const [currentSection, setCurrentSection] = useState<string>("HEADER");
@@ -19,6 +20,7 @@ export default function Home() {
 			"about",
 			"my-journey",
 			"skills",
+			"my-corner",
 			"projects",
 			"contact"
 		];
@@ -118,6 +120,9 @@ export default function Home() {
 				</div>
 				<div className="w-3/4 m-auto">
 					<Projects />
+				</div>
+				<div className="w-3/4 m-auto">
+					<MyCorner />
 				</div>
 				<div className="w-3/4 m-auto">
 					<Contact />
