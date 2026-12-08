@@ -14,8 +14,8 @@ export default function Navigation({
 		"ABOUT",
 		"MY JOURNEY",
 		"SKILLS",
-		"MY CORNER",
 		"PROJECTS",
+		"MY CORNER",
 		"CONTACT"
 	];
 
@@ -33,7 +33,9 @@ export default function Navigation({
 						></div>
 						<HashLink
 							to={
-								section === "HEADER" ? "#header" : `#${section.toLowerCase().replace(/ /g, "-")}`
+								section === "HEADER"
+									? "#header"
+									: `#${section.toLowerCase().replace(/ /g, "-")}`
 							}
 							scroll={(el: HTMLElement) =>
 								el.scrollIntoView({
